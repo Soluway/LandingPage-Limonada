@@ -7,7 +7,10 @@
        meta refresh 0 + canonical a la home, que Google trata como redirección permanente. -->
   <link rel="canonical" href="https://limonada.online/" />
   <meta http-equiv="refresh" content="0; url=/#barberias" />
-  <script>location.replace("/#barberias");</script>
+  <!-- Atribución primero (síncrono): un anuncio a /barberia con UTMs no puede perderlos en el
+       redirect. El script de abajo conserva la query en el destino. -->
+  <script src="/tracking.js" data-capture-only></script>
+  <script>location.replace("/" + location.search + "#barberias");</script>
 </head>
 <body>
   <p><a href="/#barberias">Limonada para barberías</a></p>
