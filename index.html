@@ -677,11 +677,12 @@
     .precios { background: var(--paper); }
     .tarifas {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 40px;
-      align-items: start;
     }
     .tarifa {
+      display: flex;
+      flex-direction: column;
       background: #FFFDF4;
       border: 2px solid var(--ink-k);
       padding: 30px 26px;
@@ -713,7 +714,7 @@
     .tarifa-precio {
       font-family: 'Poppins', sans-serif;
       font-weight: 800;
-      font-size: 42px;
+      font-size: clamp(32px, 3.4vw, 42px);
       color: var(--ink-k);
       line-height: 1.1;
       margin: 12px 0 2px;
@@ -755,7 +756,7 @@
       top: 16px;
       transform: none;
     }
-    .tarifa .btn { width: 100%; text-align: center; padding: 13px 10px; font-size: 13.5px; }
+    .tarifa .btn { margin-top: auto; width: 100%; text-align: center; padding: 13px 10px; font-size: 13.5px; }
     .tarifa.pro .btn-ink { background: var(--paper); }
     .precios-nota {
       margin-top: 40px;
@@ -1192,7 +1193,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
           <li>Turnos ilimitados</li>
           <li>Todo lo del plan Starter</li>
           <li>Cobro de señas con Mercado Pago</li>
-          <li>Tu página en tunegocio.limonada.online</li>
+          <li>Tu página en tunegocio.<wbr>limonada.online</li>
           <li>Recordatorio 2 h antes y pedido de reseñas</li>
           <li>Reportes</li>
           <li>Comisiones por profesional</li>
