@@ -62,7 +62,7 @@
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
         "inLanguage": "es-AR",
-        "description": "Sistema de turnos online para peluquerías, barberías, estéticas y negocios que trabajan con turnos. Página de reservas por link, agenda, recordatorios por email y reportes.",
+        "description": "Sistema de turnos online para peluquerías, barberías, estéticas y negocios que trabajan con turnos. Página de reservas por link, agenda, recordatorios por email, cobro de señas con Mercado Pago y reportes.",
         "offers": [
           { "@type": "Offer", "name": "Starter", "price": "0", "priceCurrency": "ARS" },
           { "@type": "Offer", "name": "Pro", "price": "24900", "priceCurrency": "ARS" },
@@ -677,11 +677,12 @@
     .precios { background: var(--paper); }
     .tarifas {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 40px;
-      align-items: start;
     }
     .tarifa {
+      display: flex;
+      flex-direction: column;
       background: #FFFDF4;
       border: 2px solid var(--ink-k);
       padding: 30px 26px;
@@ -713,7 +714,7 @@
     .tarifa-precio {
       font-family: 'Poppins', sans-serif;
       font-weight: 800;
-      font-size: 42px;
+      font-size: clamp(32px, 3.4vw, 42px);
       color: var(--ink-k);
       line-height: 1.1;
       margin: 12px 0 2px;
@@ -755,7 +756,7 @@
       top: 16px;
       transform: none;
     }
-    .tarifa .btn { width: 100%; text-align: center; padding: 13px 10px; font-size: 13.5px; }
+    .tarifa .btn { margin-top: auto; width: 100%; text-align: center; padding: 13px 10px; font-size: 13.5px; }
     .tarifa.pro .btn-ink { background: var(--paper); }
     .precios-nota {
       margin-top: 40px;
@@ -985,6 +986,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
           <li><span class="antes">Turnos por chat a toda hora</span><span class="despues">Reservas online 24/7, solas</span></li>
           <li><span class="antes">Agenda en papel o Excel</span><span class="despues">Calendario digital en tiempo real</span></li>
           <li><span class="antes">Clientes que se olvidan</span><span class="despues">Recordatorios automáticos</span></li>
+          <li><span class="antes">Reservan y no vienen</span><span class="despues">Seña cobrada por Mercado Pago</span></li>
           <li><span class="antes">Comisiones a mano</span><span class="despues">Reporte automático por profesional</span></li>
           <li><span class="antes">Sin saber cuánto facturás</span><span class="despues">Reportes en tiempo real</span></li>
         </ul>
@@ -1038,11 +1040,27 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       </div>
       <div class="func">
         <div class="func-name">Link de reserva público</div>
-        <p>Tu página en <strong>app.limonada.online/tu-negocio</strong>. Eligen servicio, profesional y horario sin registro obligatorio.</p>
+        <p>Tu página en <strong>app.limonada.online/tu-negocio</strong>. Eligen servicio, profesional y horario sin registro obligatorio. Con <strong>QR y cartel para imprimir</strong>.</p>
+      </div>
+      <div class="func">
+        <div class="func-name">Cobro de señas</div>
+        <p>Pedí una seña fija, un porcentaje o el turno completo y cobralo por <strong>Mercado Pago</strong>. La plata entra directo a tu cuenta. En Pro y Business.</p>
       </div>
       <div class="func">
         <div class="func-name">Notificaciones automáticas</div>
-        <p>Confirmaciones, recordatorios y cancelaciones por <strong>email</strong>, con la anticipación que definas.</p>
+        <p>Confirmación y recordatorio 24 h antes por <strong>email</strong>. En Pro y Business, también recordatorio 2 h antes, aviso de cancelación y tu agenda del día cada mañana.</p>
+      </div>
+      <div class="func">
+        <div class="func-name">Pedido de reseñas</div>
+        <p>Después de cada turno completado, le pedimos al cliente que te deje una <strong>reseña</strong> en el link que elijas. En Pro y Business.</p>
+      </div>
+      <div class="func">
+        <div class="func-name">Bloqueo de horarios</div>
+        <p>Vacaciones, feriados o un trámite: bloqueás el horario del <strong>local o de un profesional</strong> y deja de aparecer en tu link.</p>
+      </div>
+      <div class="func">
+        <div class="func-name">Tu página web</div>
+        <p>Una página para tu negocio en <strong>tunegocio.limonada.online</strong>, con tus textos, fotos y colores. En Pro y Business.</p>
       </div>
       <div class="func">
         <div class="func-name">Reportes y métricas</div>
@@ -1147,7 +1165,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <section class="precios" id="precios" aria-labelledby="h2-precios">
   <div class="container">
     <h2 class="sec-title" id="h2-precios">Planes para cada etapa</h2>
-    <p class="sec-sub">14 días gratis, sin tarjeta de crédito. Cancelás cuando quieras.</p>
+    <p class="sec-sub">Pro y Business: 14 días gratis, sin tarjeta de crédito. Cancelás cuando quieras.</p>
     <div class="tarifas">
       <div class="tarifa">
         <h3>Starter</h3>
@@ -1158,8 +1176,10 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
           <li>Hasta 60 turnos por mes</li>
           <li>Agenda digital</li>
           <li>Link de reservas público</li>
-          <li>Notificaciones automáticas</li>
-          <li class="no">Reportes avanzados</li>
+          <li>Confirmación y recordatorio por email</li>
+          <li>Bloqueo de horarios</li>
+          <li class="no">Cobro de señas</li>
+          <li class="no">Reportes</li>
         </ul>
         <a class="btn btn-line" href="https://app.limonada.online/?plan=free">Empezar gratis</a>
       </div>
@@ -1172,7 +1192,10 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
           <li>Hasta 3 profesionales</li>
           <li>Turnos ilimitados</li>
           <li>Todo lo del plan Starter</li>
-          <li>Reportes avanzados</li>
+          <li>Cobro de señas con Mercado Pago</li>
+          <li>Tu página en tunegocio.<wbr>limonada.online</li>
+          <li>Recordatorio 2 h antes y pedido de reseñas</li>
+          <li>Reportes</li>
           <li>Comisiones por profesional</li>
           <li>Gestión de equipo</li>
         </ul>
@@ -1192,7 +1215,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
         <a class="btn btn-line" href="https://app.limonada.online/?plan=business">Probar 14 días gratis</a>
       </div>
     </div>
-    <p class="precios-nota">Precios en pesos argentinos: sin sorpresas en dólares</p>
+    <p class="precios-nota">Precios finales en pesos argentinos: sin sorpresas en dólares</p>
   </div>
 </section>
 
@@ -1236,7 +1259,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     </nav>
     <div class="foot-meta">
       <span>© 2026 Limonada · un producto de <a href="https://soluway.com.ar">Soluway</a></span>
-      <span><a href="https://app.limonada.online/legal/terminos">Términos</a> · <a href="https://app.limonada.online/legal/privacidad">Privacidad</a></span>
+      <span><a href="https://app.limonada.online/legal/terminos">Términos</a> · <a href="https://app.limonada.online/legal/privacidad">Privacidad</a> · <a href="https://app.limonada.online/legal/baja-y-arrepentimiento#baja">Botón de baja</a> · <a href="https://app.limonada.online/legal/baja-y-arrepentimiento#arrepentimiento">Botón de arrepentimiento</a></span>
+      <span><a href="https://www.argentina.gob.ar/produccion/defensadelconsumidor/formulario" target="_blank" rel="noopener noreferrer">Defensa de las y los Consumidores. Para reclamos Ingrese aquí</a></span>
       <span>Hecho en Argentina</span>
     </div>
   </div>
