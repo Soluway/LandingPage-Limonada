@@ -16,7 +16,8 @@
 - Starter: gratis, 1 profesional, hasta 60 turnos por mes.
 - Pro: $24.900/mes, hasta 3 profesionales, turnos ilimitados.
 - Business: $54.900/mes, profesionales ilimitados, multi-sucursal.
-- 14 días de prueba, sin tarjeta de crédito.
+- Pro y Business: 14 días de prueba, sin tarjeta de crédito. Al terminar, si no se contrata, la cuenta pasa a Starter sin cobro.
+- Precios finales, con impuestos incluidos. Botón de baja y de arrepentimiento: https://app.limonada.online/legal/baja-y-arrepentimiento
 
 ## Enlaces
 - Sitio: https://limonada.online/
