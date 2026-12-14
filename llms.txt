@@ -17,10 +17,10 @@
 - Agenda de turnos para barberías: cada servicio (corte, fade, barba, corte + barba) con su duración, el cliente elige su barbero o "cualquiera disponible", los que entran sin turno se cargan a mano y bloquean ese horario, y comisiones por barbero. Detalle: https://limonada.online/#barberias
 
 ## Planes (precios en pesos argentinos)
-- Starter: gratis, 1 profesional, hasta 60 turnos por mes.
+- Starter: $7.900/mes, 1 profesional, hasta 60 turnos por mes.
 - Pro: $24.900/mes, hasta 3 profesionales, turnos ilimitados.
 - Business: $54.900/mes, profesionales ilimitados, multi-sucursal.
-- Pro y Business: 14 días de prueba, sin tarjeta de crédito. Al terminar, si no se contrata, la cuenta pasa a Starter sin cobro.
+- Cualquier plan: 14 días de prueba gratis, sin tarjeta de crédito. Al terminar, si no se contrata, la cuenta se pausa hasta elegir un plan; los datos se conservan. No hay plan gratuito permanente.
 - Precios finales, con impuestos incluidos. Botón de baja y de arrepentimiento: https://app.limonada.online/legal/baja-y-arrepentimiento
 
 ## Enlaces
