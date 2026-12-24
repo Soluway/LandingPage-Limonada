@@ -6,20 +6,22 @@
 - Página pública de reservas por link: el cliente elige servicio, profesional, fecha y hora, sin registro obligatorio.
 - Agenda en tiempo real por profesional o puesto.
 - Confirmación y recordatorio 24 h antes por email en todos los planes. En Pro y Business, también recordatorio 2 h antes, aviso de cancelación, pedido de reseña después del turno y resumen diario de la agenda para el negocio.
-- Cobro de señas con Mercado Pago (Pro y Business): seña fija, porcentaje o turno completo; el pago entra a la cuenta de Mercado Pago del negocio.
-- Página propia del negocio en {negocio}.limonada.online (Pro y Business).
+- Cobro de señas con Mercado Pago (todos los planes): seña fija, porcentaje o turno completo; el pago entra a la cuenta de Mercado Pago del negocio.
+- Próximamente: página propia del negocio en {negocio}.limonada.online (Pro y Business).
+- Inventario y venta de productos, con descuento de insumos al cerrar el turno (Pro y Business).
+- Emails para que los clientes vuelvan a reservar (Pro y Business).
 - Bloqueo de horarios por sucursal o profesional (vacaciones, feriados).
 - QR y cartel imprimible del link de reservas.
-- Reportes de ingresos, ocupación y comisiones por profesional.
-- Gestión de equipo y multi-sucursal.
+- Reportes de ingresos, ocupación y comisiones por profesional (Pro y Business).
+- Gestión de equipo (Pro y Business) y varias sucursales (Business).
 
 ## Para barberías
 - Agenda de turnos para barberías: cada servicio (corte, fade, barba, corte + barba) con su duración, el cliente elige su barbero o "cualquiera disponible", los que entran sin turno se cargan a mano y bloquean ese horario, y comisiones por barbero. Detalle: https://limonada.online/#barberias
 
 ## Planes (precios en pesos argentinos)
-- Starter: $7.900/mes, 1 profesional, hasta 60 turnos por mes.
-- Pro: $24.900/mes, hasta 3 profesionales, turnos ilimitados.
-- Business: $54.900/mes, profesionales ilimitados, multi-sucursal.
+- Starter: $7.900/mes, 1 profesional, turnos ilimitados, cobro de señas.
+- Pro: $24.900/mes, 3 profesionales incluidos y hasta 5 extra a $5.000/mes cada uno, turnos ilimitados.
+- Business: $54.900/mes, 8 profesionales incluidos y extra a $5.000/mes cada uno, turnos ilimitados, varias sucursales.
 - Cualquier plan: 14 días de prueba gratis, sin tarjeta de crédito. Al terminar, si no se contrata, la cuenta se pausa hasta elegir un plan; los datos se conservan. No hay plan gratuito permanente.
 - Precios finales, con impuestos incluidos. Botón de baja y de arrepentimiento: https://app.limonada.online/legal/baja-y-arrepentimiento
 

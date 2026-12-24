@@ -22,7 +22,7 @@ Simplicidad extrema. Configurado en minutos, sin curva de aprendizaje y sin feat
 
 - App del producto: https://app.limonada.online (CTA de la landing apunta ahí). Link público de reservas de cada negocio: `app.limonada.online/{slug}` (todos los planes); con landing por negocio activa (Pro/Business) redirige a `{slug}.limonada.online`. `limonada.online/{slug}` NO existe (404).
 - El cliente final del negocio reserva desde el celular vía un link público que el negocio comparte (WhatsApp/Instagram).
-- Mercado argentino: voseo, precios en pesos. Planes vigentes (confirmados por Tiziano 2026-10-27, pisan cualquier valor anterior del repo): Starter gratis, Pro $24.900/mes, Business $54.900/mes.
+- Mercado argentino: voseo, precios en pesos. Planes vigentes (2026-12-24, pisan cualquier valor anterior del repo; la fuente es `packages/domain/src/plans.ts` de limonada-app): Starter $7.900/mes (1 profesional, turnos ilimitados, señas), Pro $24.900/mes (3 profesionales + hasta 5 extra a $5.000), Business $54.900/mes (8 profesionales, extra a $5.000, varias sucursales). Sin plan gratis: 14 días de prueba.
 - Contacto/soporte: soporte@limonada.online (buzón Zoho del dominio, definido por Tiziano 2026-10-27). Es el mail público en sitio, schema y llms.txt; reemplaza a soluway.group@gmail.com en la landing.
 
 ## Capabilities and Constraints
